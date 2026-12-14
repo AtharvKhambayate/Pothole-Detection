@@ -37,6 +37,12 @@ python run.py
 
 Open <http://127.0.0.1:5000>.
 
+### Local administrator
+
+- Email: `admin@roadwatch.local`
+- Password: `RoadWatch!2026`
+
+These are development-only credentials. Change the password in Settings and set a private `ADMIN_PASSWORD` before initializing a new deployment. Passwords are stored as Werkzeug hashes, not plaintext.
 
 ## Hardware API
 
